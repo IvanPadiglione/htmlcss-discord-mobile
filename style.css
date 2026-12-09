@@ -1,0 +1,28 @@
+:root {
+    --bg: #23238c;
+    --card: #5b62d6;
+    --primary: #5865f2;
+    --white: #ffffff;
+    --text-dark: #060607;
+
+    --font-title: "Sigmar", "Arial Black", sans-serif;
+    --font-body: "DM Sans", Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
