@@ -129,3 +129,45 @@ img {
     stroke-linecap: round;
     stroke-linejoin: round;
 }
+
+/* CARD */
+.card {
+    position: relative;
+    margin: 72px 27px 0;
+    padding: 76px 35px 76px;
+    border-radius: 32px;
+    background-color: var(--card);
+    background-image: url("img/background.png");
+    background-size: cover;
+    background-position: center;
+}
+
+.card .title {
+    font-size: 33px;
+}
+
+.card__badge {
+    position: absolute;
+    object-fit: contain;
+    pointer-events: none;
+}
+
+.card__badge--cube {
+    top: -46px;
+    left: 66px;
+    width: 98px;
+    height: 98px;
+}
+
+.card__badge--eyes {
+    top: -36px;
+    left: 62px;
+    width: 104px;
+    height: 104px;
+}
+
+.card__media {
+    width: 100%;
+    height: auto;
+    border-radius: 28px;
+}
