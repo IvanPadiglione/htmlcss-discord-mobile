@@ -26,3 +26,26 @@ img {
     display: block;
     max-width: 100%;
 }
+
+/* PAGINA */
+.page {
+    width: 512px;
+    margin: 0 auto;
+    padding-bottom: 72px;
+    background: var(--bg);
+    overflow: hidden;
+}
+
+/* HERO */
+.hero {
+    width: 512px;
+    height: 269px;
+    overflow: hidden;
+}
+
+.hero__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: left center;
+}
